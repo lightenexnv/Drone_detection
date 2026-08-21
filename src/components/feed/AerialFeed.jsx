@@ -259,7 +259,7 @@ export default function AerialFeed({
 
       {/* Feed Header Overlay */}
       <div className="absolute top-3 left-3 right-3 z-20 flex items-center justify-between pointer-events-none">
-        <div className="flex items-center space-x-2 bg-command-surface/90 backdrop-blur-md px-3 py-1.5 rounded border border-command-border pointer-events-auto shadow-md">
+        <div className="flex items-center space-x-2 bg-command-surface px-3 py-1.5 rounded border border-command-border pointer-events-auto shadow-md">
           <div className="flex items-center space-x-1.5">
             {connectionStatus === 'CONNECTED' ? (
               <span className="w-2 h-2 rounded-full bg-command-success animate-pulse" />
@@ -281,7 +281,7 @@ export default function AerialFeed({
 
         {/* Video Sequence Controls & Metrics */}
         <div className="flex items-center space-x-2 pointer-events-auto">
-          <div className="flex items-center space-x-1 bg-command-surface/90 backdrop-blur-md p-1 rounded border border-command-border">
+          <div className="flex items-center space-x-1 bg-command-surface p-1 rounded border border-command-border">
             <button
               onClick={handlePrevVideo}
               className="p-1 rounded text-command-muted hover:text-command-text hover:bg-command-surface2 transition-colors"
@@ -303,7 +303,7 @@ export default function AerialFeed({
             </button>
           </div>
 
-          <div className="hidden sm:flex items-center space-x-1.5 bg-command-surface/90 backdrop-blur-md px-2.5 py-1 rounded border border-command-border text-[10px] font-mono text-command-muted">
+          <div className="hidden sm:flex items-center space-x-1.5 bg-command-surface px-2.5 py-1 rounded border border-command-border text-[10px] font-mono text-command-muted">
             <span>1280x720 HD</span>
             <span>•</span>
             <span>{connectionStatus === 'CONNECTED' ? `${droneTelemetry.fps} FPS` : '8 FPS'}</span>
@@ -314,7 +314,7 @@ export default function AerialFeed({
       </div>
 
       {/* Floating Zoom Controls Bar (Right side of feed) */}
-      <div className="absolute top-14 right-3 z-20 flex flex-col items-center space-y-1.5 bg-command-surface/90 backdrop-blur-md p-1.5 rounded-lg border border-command-border shadow-lg font-mono text-xs">
+      <div className="absolute top-14 right-3 z-20 flex flex-col items-center space-y-1.5 bg-command-surface p-1.5 rounded-lg border border-command-border shadow-lg font-mono text-xs">
         <button
           onClick={handleZoomIn}
           disabled={zoomLevel >= 4.0}
@@ -383,7 +383,7 @@ export default function AerialFeed({
 
       {/* Telemetry Footer Overlay */}
       <div className="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between pointer-events-none text-[10px] font-mono">
-        <div className="bg-command-surface/90 backdrop-blur-md px-3 py-1.5 rounded-md border border-command-border text-command-text pointer-events-auto flex items-center space-x-2.5 shadow-md">
+        <div className="bg-command-surface px-3 py-1.5 rounded-md border border-command-border text-command-text pointer-events-auto flex items-center space-x-2.5 shadow-md">
           <div className="flex items-center space-x-1.5">
             <span className="w-2 h-2 rounded-full bg-command-accent animate-ping" />
             <span className="text-command-subtle font-bold">DRONE IN-FLIGHT GPS:</span>
@@ -413,7 +413,7 @@ export default function AerialFeed({
         </div>
 
         {selectedIncident && (
-          <div className="bg-command-surface/90 backdrop-blur-md px-2.5 py-1.5 rounded-md border border-command-border text-command-text pointer-events-auto flex items-center space-x-1.5 shadow-md">
+          <div className="bg-command-surface px-2.5 py-1.5 rounded-md border border-command-border text-command-text pointer-events-auto flex items-center space-x-1.5 shadow-md">
             <Sparkles className="w-3.5 h-3.5 text-command-accent" />
             <span>AI TARGET LOCK:</span>
             <span className="font-bold text-command-accent">{selectedIncident.id}</span>

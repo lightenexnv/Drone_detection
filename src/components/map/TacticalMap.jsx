@@ -258,7 +258,7 @@ export default function TacticalMap({
   return (
     <div className="relative w-full h-full bg-command-bg rounded-lg border border-command-border overflow-hidden flex flex-col">
       {/* Map Overlay Badge & Layer Mode Switcher */}
-      <div className="absolute top-3 left-3 z-[1000] flex items-center space-x-2 bg-command-surface/90 backdrop-blur-md px-3 py-1.5 rounded-md border border-command-border shadow-lg text-xs font-mono">
+      <div className="absolute top-3 left-3 z-[1000] flex items-center space-x-2 bg-command-surface px-3 py-1.5 rounded-md border border-command-border shadow-lg text-xs font-mono">
         <Globe className="w-4 h-4 text-command-accent" />
         <span className="font-bold text-command-text">SATELLITE GIS RECON</span>
 
@@ -290,7 +290,7 @@ export default function TacticalMap({
       <div ref={mapRef} className="w-full h-full z-0" />
 
       {/* Legend Bar */}
-      <div className="absolute bottom-3 right-3 z-[1000] hidden sm:flex items-center space-x-3 bg-command-surface/90 backdrop-blur-md px-3 py-1.5 rounded-md border border-command-border shadow-lg text-[11px] font-mono">
+      <div className="absolute bottom-3 right-3 z-[1000] hidden sm:flex items-center space-x-3 bg-command-surface px-3 py-1.5 rounded-md border border-command-border shadow-lg text-[11px] font-mono">
         <div className="flex items-center space-x-1">
           <span className="w-2.5 h-2.5 rounded-full bg-command-critical" />
           <span className="text-command-muted">CRITICAL</span>

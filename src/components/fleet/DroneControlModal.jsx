@@ -28,7 +28,7 @@ export default function DroneControlModal({
   const isSurveying = drone.status === 'SURVEYING';
 
   return (
-    <div className="fixed inset-0 z-[2000] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-[2000] bg-black/60 flex items-center justify-center p-4">
       <div className="bg-command-surface border border-command-border rounded-xl shadow-2xl w-full max-w-lg overflow-hidden flex flex-col font-sans">
         {/* Header */}
         <div className="p-4 border-b border-command-border bg-command-surface2 flex items-center justify-between">
