@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root, .dark {
+  --color-bg: #0B1118;
+  --color-surface: #111A24;
+  --color-surface2: #16212C;
+  --color-surface3: #1C2B3A;
+  --color-border: #1E2D3D;
+  --color-border-bright: #2A3F55;
+  --color-text: #F1F5F9;
+  --color-muted: #94A3B8;
+  --color-subtle: #64748B;
+}
+
+.light {
+  --color-bg: #F1F5F9;
+  --color-surface: #FFFFFF;
+  --color-surface2: #F8FAFC;
+  --color-surface3: #E2E8F0;
+  --color-border: #CBD5E1;
+  --color-border-bright: #94A3B8;
+  --color-text: #0F172A;
+  --color-muted: #334155;
+  --color-subtle: #64748B;
+}
+
+/* Custom Scrollbars for Command Center */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-bright);
+}
+
+/* Leaflet Styling according to theme */
+.leaflet-container {
+  background-color: var(--color-bg) !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.dark .leaflet-popup-content-wrapper {
+  background: #111A24 !important;
+  color: #F1F5F9 !important;
+  border: 1px solid #1E2D3D !important;
+}
+
+.light .leaflet-popup-content-wrapper {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #CBD5E1 !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3) !important;
+  padding: 4px !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: var(--color-surface) !important;
+  color: var(--color-muted) !important;
+  border-color: var(--color-border) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: var(--color-surface2) !important;
+  color: var(--color-text) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(11, 17, 24, 0.7) !important;
+  color: #64748B !important;
+  font-size: 10px !important;
+}
+
+.light .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Pulse Animations for Custom Leaflet Markers */
+@keyframes markerPulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 12px rgba(255, 59, 48, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(255, 59, 48, 0);
+  }
+}
+
+.marker-critical-pulse {
+  animation: markerPulse 2s infinite;
+}
